@@ -1,0 +1,74 @@
+# ─────────────────────────────────────────────
+# Dependencies
+# ─────────────────────────────────────────────
+# All installed npm packages — never commit these.
+# Anyone can run "npm install" to get them back.
+node_modules
+
+# ─────────────────────────────────────────────
+# Build output
+# ─────────────────────────────────────────────
+# Vite / React build output folder
+dist/
+build/
+
+# TypeScript compiled output (if you ever compile manually)
+out/
+
+# ─────────────────────────────────────────────
+# Environment variables
+# ─────────────────────────────────────────────
+# .env files often contain secrets (API keys, passwords).
+# NEVER commit these — use .env.example with empty values instead.
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ─────────────────────────────────────────────
+# Logs
+# ─────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─────────────────────────────────────────────
+# OS generated files
+# ─────────────────────────────────────────────
+# macOS folder metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows thumbnail cache
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# ─────────────────────────────────────────────
+# Editor / IDE files
+# ─────────────────────────────────────────────
+# VS Code workspace settings (keep .vscode/extensions.json if you want
+# to recommend extensions to teammates, but ignore personal settings)
+.vscode/*
+!.vscode/extensions.json
+
+# JetBrains IDEs (WebStorm, IntelliJ)
+.idea/
+
+# ─────────────────────────────────────────────
+# TypeScript
+# ─────────────────────────────────────────────
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+# ─────────────────────────────────────────────
+# Vite
+# ─────────────────────────────────────────────
+# Vite cache folder
+.vite/
